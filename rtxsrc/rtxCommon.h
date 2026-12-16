@@ -92,7 +92,7 @@ rtxErrSetData(pctxt,stat,__FILE__,__LINE__)
 rtxErrSetData(pctxt,stat,__FILE__,__LINE__)
 
 #define rtxErrGetStatus(pctxt) pctxt->errInfo.status
-#define rtxErrSetNonFatal(pctxt) stat=pctxt->errInfo.status
+#define rtxErrSetNonFatal(pctxt) ret=pctxt->errInfo.status
 
 #ifndef EXTERNRT
 #ifdef ASN1DLL
